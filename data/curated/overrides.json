@@ -1,0 +1,854 @@
+{
+  "ADD": {
+    "popularity": 2
+  },
+  "AEP": {
+    "aliases": [
+      "Aeroparque"
+    ],
+    "metro": "BUE",
+    "popularity": 1
+  },
+  "AKL": {
+    "popularity": 2
+  },
+  "AMS": {
+    "aliases": [
+      "Schiphol"
+    ],
+    "popularity": 3
+  },
+  "ARN": {
+    "aliases": [
+      "Arlanda"
+    ],
+    "popularity": 2
+  },
+  "ATH": {
+    "popularity": 2
+  },
+  "ATL": {
+    "aliases": [
+      "Hartsfield"
+    ],
+    "popularity": 3
+  },
+  "AUH": {
+    "names": {
+      "ar": "مطار زايد الدولي"
+    },
+    "popularity": 3
+  },
+  "BAH": {
+    "aliases": [
+      "Bahrain"
+    ],
+    "names": {
+      "ar": "مطار البحرين الدولي"
+    },
+    "popularity": 2
+  },
+  "BCN": {
+    "popularity": 3
+  },
+  "BER": {
+    "popularity": 2
+  },
+  "BGY": {
+    "metro": "MIL",
+    "popularity": 1
+  },
+  "BKK": {
+    "aliases": [
+      "Suvarnabhumi"
+    ],
+    "metro": "BKK",
+    "names": {
+      "th": "ท่าอากาศยานสุวรรณภูมิ",
+      "zh": "曼谷素万那普国际机场"
+    },
+    "popularity": 3
+  },
+  "BLR": {
+    "aliases": [
+      "Bangalore"
+    ],
+    "popularity": 3
+  },
+  "BNE": {
+    "popularity": 2
+  },
+  "BOG": {
+    "aliases": [
+      "El Dorado"
+    ],
+    "popularity": 2
+  },
+  "BOM": {
+    "aliases": [
+      "Bombay"
+    ],
+    "popularity": 3
+  },
+  "BOS": {
+    "aliases": [
+      "Logan"
+    ],
+    "popularity": 3
+  },
+  "BPN": {
+    "popularity": 1
+  },
+  "BRU": {
+    "aliases": [
+      "Zaventem"
+    ],
+    "city": "Brussels",
+    "names": {
+      "fr": "Aéroport de Bruxelles",
+      "nl": "Luchthaven Brussel"
+    },
+    "popularity": 3
+  },
+  "BVA": {
+    "aliases": [
+      "Beauvais"
+    ],
+    "metro": "PAR",
+    "popularity": 1
+  },
+  "BWI": {
+    "metro": "WAS",
+    "popularity": 2
+  },
+  "CAI": {
+    "names": {
+      "ar": "مطار القاهرة الدولي"
+    },
+    "popularity": 2
+  },
+  "CAN": {
+    "names": {
+      "zh": "广州白云国际机场"
+    },
+    "popularity": 3
+  },
+  "CCU": {
+    "aliases": [
+      "Calcutta"
+    ],
+    "popularity": 2
+  },
+  "CDG": {
+    "aliases": [
+      "Charles de Gaulle",
+      "Roissy"
+    ],
+    "metro": "PAR",
+    "names": {
+      "fr": "Aéroport de Paris-Charles-de-Gaulle",
+      "ja": "シャルル・ド・ゴール国際空港",
+      "zh": "巴黎戴高乐机场"
+    },
+    "popularity": 3
+  },
+  "CGH": {
+    "aliases": [
+      "Congonhas"
+    ],
+    "metro": "SAO",
+    "popularity": 2
+  },
+  "CGK": {
+    "popularity": 3
+  },
+  "CIA": {
+    "aliases": [
+      "Ciampino",
+      "Roma Ciampino"
+    ],
+    "metro": "ROM",
+    "names": {
+      "it": "Aeroporto di Roma–Ciampino"
+    },
+    "popularity": 1
+  },
+  "CLT": {
+    "popularity": 2
+  },
+  "CPH": {
+    "popularity": 2
+  },
+  "CPT": {
+    "popularity": 2
+  },
+  "CTA": {
+    "popularity": 2
+  },
+  "CUN": {
+    "aliases": [
+      "Cancun"
+    ],
+    "popularity": 2
+  },
+  "DCA": {
+    "aliases": [
+      "Reagan",
+      "National"
+    ],
+    "metro": "WAS",
+    "popularity": 2
+  },
+  "DEL": {
+    "aliases": [
+      "New Delhi"
+    ],
+    "popularity": 3
+  },
+  "DEN": {
+    "popularity": 3
+  },
+  "DFW": {
+    "aliases": [
+      "Dallas Fort Worth"
+    ],
+    "popularity": 3
+  },
+  "DME": {
+    "metro": "MOW",
+    "names": {
+      "ru": "Домодедово"
+    },
+    "popularity": 2
+  },
+  "DMK": {
+    "aliases": [
+      "Don Mueang"
+    ],
+    "metro": "BKK",
+    "names": {
+      "th": "ท่าอากาศยานดอนเมือง"
+    },
+    "popularity": 2
+  },
+  "DOH": {
+    "names": {
+      "ar": "مطار حمد الدولي"
+    },
+    "popularity": 3
+  },
+  "DPS": {
+    "aliases": [
+      "Bali"
+    ],
+    "city": "Denpasar",
+    "names": {
+      "id": "Bandar Udara Ngurah Rai",
+      "ja": "ングラ・ライ国際空港",
+      "zh": "巴厘岛伍拉·赖国际机场"
+    },
+    "popularity": 3
+  },
+  "DTW": {
+    "popularity": 2
+  },
+  "DUB": {
+    "popularity": 2
+  },
+  "DWC": {
+    "aliases": [
+      "Al Maktoum"
+    ],
+    "names": {
+      "ar": "مطار آل مكتوم الدولي"
+    },
+    "popularity": 1
+  },
+  "DXB": {
+    "aliases": [
+      "دبي"
+    ],
+    "names": {
+      "ar": "مطار دبي الدولي",
+      "ja": "ドバイ国際空港",
+      "zh": "迪拜国际机场"
+    },
+    "popularity": 3
+  },
+  "EWR": {
+    "aliases": [
+      "Newark"
+    ],
+    "metro": "NYC",
+    "popularity": 3
+  },
+  "EZE": {
+    "aliases": [
+      "Ezeiza"
+    ],
+    "metro": "BUE",
+    "popularity": 3
+  },
+  "FCO": {
+    "aliases": [
+      "Fiumicino",
+      "Roma Fiumicino"
+    ],
+    "metro": "ROM",
+    "names": {
+      "it": "Aeroporto di Roma–Fiumicino",
+      "zh": "罗马菲乌米奇诺机场"
+    },
+    "popularity": 3
+  },
+  "FLL": {
+    "aliases": [
+      "Fort Lauderdale"
+    ],
+    "popularity": 2
+  },
+  "FRA": {
+    "names": {
+      "zh": "法兰克福机场"
+    },
+    "popularity": 3
+  },
+  "GIG": {
+    "aliases": [
+      "Galeão"
+    ],
+    "popularity": 2
+  },
+  "GMP": {
+    "aliases": [
+      "Gimpo"
+    ],
+    "metro": "SEL",
+    "names": {
+      "ko": "김포국제공항",
+      "zh": "金浦国际机场"
+    },
+    "popularity": 2
+  },
+  "GOI": {
+    "aliases": [
+      "Goa",
+      "Dabolim"
+    ],
+    "popularity": 2
+  },
+  "GOX": {
+    "aliases": [
+      "North Goa",
+      "Mopa"
+    ],
+    "popularity": 1
+  },
+  "GRU": {
+    "aliases": [
+      "Guarulhos"
+    ],
+    "metro": "SAO",
+    "names": {
+      "zh": "瓜鲁柳斯国际机场"
+    },
+    "popularity": 3
+  },
+  "HAN": {
+    "popularity": 2
+  },
+  "HEL": {
+    "popularity": 2
+  },
+  "HKG": {
+    "names": {
+      "ja": "香港国際空港",
+      "zh": "香港国际机场"
+    },
+    "popularity": 3
+  },
+  "HND": {
+    "aliases": [
+      "Haneda"
+    ],
+    "city": "Tokyo",
+    "metro": "TYO",
+    "names": {
+      "ja": "羽田空港",
+      "ko": "하네다 공항",
+      "zh": "羽田机场"
+    },
+    "popularity": 3
+  },
+  "HNL": {
+    "aliases": [
+      "Honolulu"
+    ],
+    "names": {
+      "ja": "ダニエル・K・イノウエ国際空港"
+    },
+    "popularity": 2
+  },
+  "HYD": {
+    "popularity": 2
+  },
+  "IAD": {
+    "aliases": [
+      "Dulles"
+    ],
+    "metro": "WAS",
+    "popularity": 2
+  },
+  "IAH": {
+    "popularity": 3
+  },
+  "ICN": {
+    "aliases": [
+      "Incheon"
+    ],
+    "city": "Seoul",
+    "metro": "SEL",
+    "names": {
+      "ja": "仁川国際空港",
+      "ko": "인천국제공항",
+      "zh": "仁川国际机场"
+    },
+    "popularity": 3
+  },
+  "IST": {
+    "names": {
+      "ar": "مطار إسطنبول"
+    },
+    "popularity": 3
+  },
+  "ITM": {
+    "aliases": [
+      "Itami"
+    ],
+    "metro": "OSA",
+    "names": {
+      "ja": "大阪国際空港"
+    },
+    "popularity": 2
+  },
+  "ITO": {
+    "popularity": 0
+  },
+  "JED": {
+    "names": {
+      "ar": "مطار الملك عبد العزيز الدولي"
+    },
+    "popularity": 2
+  },
+  "JFK": {
+    "aliases": [
+      "Kennedy"
+    ],
+    "metro": "NYC",
+    "names": {
+      "ja": "ジョン・F・ケネディ国際空港",
+      "zh": "肯尼迪国际机场"
+    },
+    "popularity": 3
+  },
+  "JNB": {
+    "aliases": [
+      "OR Tambo"
+    ],
+    "popularity": 2
+  },
+  "KIX": {
+    "aliases": [
+      "Kansai"
+    ],
+    "metro": "OSA",
+    "names": {
+      "ja": "関西国際空港",
+      "zh": "关西国际机场"
+    },
+    "popularity": 3
+  },
+  "KOA": {
+    "aliases": [
+      "Kona",
+      "Big Island"
+    ],
+    "popularity": 1
+  },
+  "KUL": {
+    "popularity": 3
+  },
+  "LAS": {
+    "aliases": [
+      "McCarran"
+    ],
+    "popularity": 3
+  },
+  "LAX": {
+    "names": {
+      "ja": "ロサンゼルス国際空港",
+      "zh": "洛杉矶国际机场"
+    },
+    "popularity": 3
+  },
+  "LCY": {
+    "metro": "LON",
+    "popularity": 2
+  },
+  "LGA": {
+    "aliases": [
+      "LaGuardia"
+    ],
+    "metro": "NYC",
+    "popularity": 3
+  },
+  "LGW": {
+    "aliases": [
+      "Gatwick"
+    ],
+    "metro": "LON",
+    "names": {
+      "ja": "ガトウィック空港",
+      "zh": "盖特威克机场"
+    },
+    "popularity": 3
+  },
+  "LHR": {
+    "aliases": [
+      "Heathrow"
+    ],
+    "metro": "LON",
+    "names": {
+      "ar": "مطار هيثرو",
+      "ja": "ヒースロー空港",
+      "ko": "히드로 공항",
+      "zh": "希思罗机场"
+    },
+    "popularity": 3
+  },
+  "LIH": {
+    "aliases": [
+      "Kauai"
+    ],
+    "popularity": 1
+  },
+  "LIM": {
+    "popularity": 2
+  },
+  "LIN": {
+    "aliases": [
+      "Linate"
+    ],
+    "metro": "MIL",
+    "popularity": 1
+  },
+  "LIS": {
+    "popularity": 2
+  },
+  "LOZ": {
+    "force_include": true,
+    "popularity": 0
+  },
+  "LTN": {
+    "aliases": [
+      "Luton"
+    ],
+    "city": "London",
+    "metro": "LON",
+    "popularity": 2
+  },
+  "MAA": {
+    "aliases": [
+      "Madras"
+    ],
+    "popularity": 2
+  },
+  "MAD": {
+    "aliases": [
+      "Barajas"
+    ],
+    "popularity": 3
+  },
+  "MCO": {
+    "aliases": [
+      "Orlando"
+    ],
+    "popularity": 3
+  },
+  "MDW": {
+    "aliases": [
+      "Midway"
+    ],
+    "metro": "CHI",
+    "popularity": 2
+  },
+  "MEL": {
+    "aliases": [
+      "Tullamarine"
+    ],
+    "popularity": 3
+  },
+  "MEX": {
+    "aliases": [
+      "Benito Juárez"
+    ],
+    "popularity": 3
+  },
+  "MIA": {
+    "names": {
+      "es": "Aeropuerto Internacional de Miami"
+    },
+    "popularity": 3
+  },
+  "MNL": {
+    "popularity": 2
+  },
+  "MSP": {
+    "popularity": 2
+  },
+  "MUC": {
+    "aliases": [
+      "München"
+    ],
+    "names": {
+      "de": "Flughafen München",
+      "ja": "ミュンヘン空港",
+      "zh": "慕尼黑机场"
+    },
+    "popularity": 3
+  },
+  "MXP": {
+    "aliases": [
+      "Malpensa"
+    ],
+    "metro": "MIL",
+    "popularity": 3
+  },
+  "NBO": {
+    "popularity": 2
+  },
+  "NRT": {
+    "aliases": [
+      "Narita"
+    ],
+    "city": "Tokyo",
+    "metro": "TYO",
+    "names": {
+      "ja": "成田国際空港",
+      "ko": "나리타 국제공항",
+      "zh": "成田国际机场"
+    },
+    "popularity": 3
+  },
+  "OGG": {
+    "aliases": [
+      "Maui"
+    ],
+    "popularity": 1
+  },
+  "ORD": {
+    "aliases": [
+      "O'Hare"
+    ],
+    "metro": "CHI",
+    "popularity": 3
+  },
+  "ORY": {
+    "aliases": [
+      "Orly"
+    ],
+    "metro": "PAR",
+    "names": {
+      "fr": "Aéroport de Paris-Orly"
+    },
+    "popularity": 2
+  },
+  "OSL": {
+    "popularity": 2
+  },
+  "PEK": {
+    "metro": "BJS",
+    "names": {
+      "ja": "北京首都国際空港",
+      "ko": "베이징 서우두 국제공항",
+      "zh": "北京首都国际机场"
+    },
+    "popularity": 3
+  },
+  "PER": {
+    "popularity": 2
+  },
+  "PHL": {
+    "popularity": 2
+  },
+  "PHX": {
+    "popularity": 3
+  },
+  "PKX": {
+    "metro": "BJS",
+    "names": {
+      "ja": "北京大興国際空港",
+      "zh": "北京大兴国际机场"
+    },
+    "popularity": 3
+  },
+  "PTY": {
+    "popularity": 2
+  },
+  "PVG": {
+    "aliases": [
+      "Pudong"
+    ],
+    "city": "Shanghai",
+    "metro": "SHA",
+    "names": {
+      "ja": "上海浦東国際空港",
+      "zh": "上海浦东国际机场"
+    },
+    "popularity": 3
+  },
+  "RUH": {
+    "names": {
+      "ar": "مطار الملك خالد الدولي"
+    },
+    "popularity": 2
+  },
+  "SAN": {
+    "popularity": 2
+  },
+  "SAW": {
+    "aliases": [
+      "Sabiha Gökçen"
+    ],
+    "popularity": 2
+  },
+  "SCL": {
+    "names": {
+      "es": "Aeropuerto Internacional Arturo Merino Benítez"
+    },
+    "popularity": 3
+  },
+  "SEA": {
+    "aliases": [
+      "SeaTac"
+    ],
+    "popularity": 3
+  },
+  "SFO": {
+    "popularity": 3
+  },
+  "SGN": {
+    "aliases": [
+      "Saigon"
+    ],
+    "popularity": 2
+  },
+  "SHA": {
+    "aliases": [
+      "Hongqiao"
+    ],
+    "metro": "SHA",
+    "names": {
+      "zh": "上海虹桥国际机场"
+    },
+    "popularity": 2
+  },
+  "SIN": {
+    "aliases": [
+      "Changi"
+    ],
+    "names": {
+      "ja": "シンガポール・チャンギ国際空港",
+      "zh": "新加坡樟宜机场"
+    },
+    "popularity": 3
+  },
+  "SLC": {
+    "popularity": 2
+  },
+  "STN": {
+    "aliases": [
+      "Stansted"
+    ],
+    "city": "London",
+    "metro": "LON",
+    "popularity": 2
+  },
+  "SVO": {
+    "metro": "MOW",
+    "names": {
+      "ru": "Шереметьево"
+    },
+    "popularity": 3
+  },
+  "SYD": {
+    "popularity": 3
+  },
+  "SZX": {
+    "names": {
+      "zh": "深圳宝安国际机场"
+    },
+    "popularity": 3
+  },
+  "TLV": {
+    "aliases": [
+      "Ben Gurion"
+    ],
+    "names": {
+      "he": "נמל התעופה בן גוריון"
+    },
+    "popularity": 2
+  },
+  "TPA": {
+    "popularity": 2
+  },
+  "TPE": {
+    "aliases": [
+      "Taoyuan"
+    ],
+    "names": {
+      "zh": "台湾桃园国际机场"
+    },
+    "popularity": 3
+  },
+  "TUL": {
+    "popularity": 1
+  },
+  "VCP": {
+    "aliases": [
+      "Viracopos"
+    ],
+    "metro": "SAO",
+    "popularity": 1
+  },
+  "VIE": {
+    "popularity": 2
+  },
+  "YOW": {
+    "popularity": 1
+  },
+  "YUL": {
+    "aliases": [
+      "Trudeau"
+    ],
+    "popularity": 2
+  },
+  "YVR": {
+    "popularity": 3
+  },
+  "YXU": {
+    "popularity": 1
+  },
+  "YYC": {
+    "popularity": 2
+  },
+  "YYZ": {
+    "aliases": [
+      "Pearson"
+    ],
+    "popularity": 3
+  },
+  "ZRH": {
+    "popularity": 3
+  }
+}

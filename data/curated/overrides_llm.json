@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "iteration": 1,
+    "source": "Claude — in-session enrichment pass",
+    "date": "2026-05-27",
+    "scope": "Additive only — new IATAs not in overrides.json. Each entry expands either historical/colloquial aliases (city renames, exonyms) or critical tourism aliases that the CSV's municipality field misses.",
+    "verification_status": "spot-checked by author; production deployment should cross-check each alias against Wikidata `also known as` before trusting",
+    "notes": "Keys starting with underscore are metadata and ignored by ingest.py"
+  },
+
+  "IXU": {
+    "popularity": 1,
+    "aliases": ["Sambhajinagar", "Chhatrapati Sambhajinagar"],
+    "_reason": "City of Aurangabad officially renamed to Chhatrapati Sambhajinagar in 2023; CSV still has old name"
+  },
+  "RGN": {
+    "popularity": 2,
+    "aliases": ["Rangoon"],
+    "_reason": "Yangon known as Rangoon pre-1989; widely used in English-speaking world"
+  },
+  "LED": {
+    "popularity": 2,
+    "aliases": ["Saint Petersburg", "Leningrad", "Pulkovo"],
+    "names": {"ru": "Пулково"},
+    "_reason": "CSV city is 'St. Petersburg' with abbreviation; users type spelled-out 'Saint Petersburg'. Leningrad historic name; Pulkovo is the airport's local name"
+  },
+  "VNS": {
+    "popularity": 1,
+    "aliases": ["Banaras", "Benares", "Kashi"],
+    "_reason": "Varanasi has multiple historic/religious alternate names"
+  },
+  "TRV": {
+    "popularity": 2,
+    "aliases": ["Trivandrum"],
+    "_reason": "Pre-1991 anglicized name; still commonly used in flight search"
+  },
+  "COK": {
+    "popularity": 2,
+    "aliases": ["Cochin"],
+    "_reason": "Pre-1996 anglicized name of Kochi; CSV city is Kochi but airport name has Cochin"
+  },
+  "CGN": {
+    "popularity": 2,
+    "aliases": ["Cologne", "Köln"],
+    "_reason": "CSV municipality 'Köln (Cologne)' folds to a single token nobody types; users search 'Cologne' alone"
+  },
+  "USM": {
+    "popularity": 1,
+    "aliases": ["Koh Samui", "Ko Samui", "Samui"],
+    "_reason": "CSV municipality 'Na Thon (Ko Samui Island)' is the village, not the destination; tourists search 'Koh Samui'"
+  },
+  "MLE": {
+    "popularity": 2,
+    "aliases": ["Maldives", "Male"],
+    "_reason": "CSV city 'Malé' has accent; users type 'Male' without it. 'Maldives' is the country, only entry point for most tourists"
+  },
+  "PMI": {
+    "popularity": 2,
+    "aliases": ["Mallorca", "Majorca"],
+    "_reason": "Island name (English: Majorca, Spanish/local: Mallorca); CSV uses full 'Palma de Mallorca'"
+  },
+  "HER": {
+    "popularity": 2,
+    "aliases": ["Crete", "Heraklio"],
+    "_reason": "Crete is the island name, most common tourist search"
+  },
+  "LPA": {
+    "popularity": 2,
+    "aliases": ["Las Palmas", "Gran Canaria"],
+    "_reason": "CSV municipality 'Gran Canaria Island' is awkward; Las Palmas is the city, Gran Canaria the island — both common"
+  },
+  "TFS": {
+    "popularity": 1,
+    "aliases": ["Tenerife South", "Tenerife Sur"],
+    "_reason": "Multiple Tenerife airports (TFS south, TFN north); explicit 'Tenerife South' disambiguates"
+  },
+  "RAK": {
+    "popularity": 2,
+    "aliases": ["Marrakech"],
+    "_reason": "CSV uses British spelling 'Marrakesh'; American/French spelling 'Marrakech' is more common"
+  },
+  "AYT": {
+    "popularity": 2,
+    "aliases": ["Turkish Riviera"],
+    "_reason": "Tourism region name; most package-tour searches use this"
+  },
+  "PPT": {
+    "popularity": 1,
+    "aliases": ["Tahiti"],
+    "_reason": "CSV city 'Papeete'; tourists search 'Tahiti' (the island)"
+  },
+  "AUA": {
+    "popularity": 1,
+    "aliases": ["Aruba"],
+    "_reason": "CSV municipality 'Oranjestad'; nobody searches the city, everyone searches 'Aruba'"
+  },
+  "SXM": {
+    "popularity": 1,
+    "aliases": ["Saint Martin", "St Martin", "St. Martin"],
+    "_reason": "Island is split Dutch (Sint Maarten) / French (Saint Martin); the airport is on the Dutch side but English speakers search either"
+  },
+  "BWN": {
+    "popularity": 1,
+    "aliases": ["Brunei"],
+    "_reason": "CSV municipality 'Bandar Seri Begawan'; international travelers search by country name"
+  },
+  "HKT": {
+    "popularity": 2,
+    "aliases": ["Phuket Island"],
+    "_reason": "CSV city is 'Phuket' already, but 'Phuket Island' is a common variant"
+  }
+}

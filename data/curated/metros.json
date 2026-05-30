@@ -1,0 +1,278 @@
+[
+  {
+    "code": "LON",
+    "name": "London",
+    "country": "GB",
+    "country_name": "United Kingdom",
+    "airports": [
+      "LHR",
+      "LGW",
+      "STN",
+      "LCY",
+      "LTN"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "zh": "伦敦",
+      "ja": "ロンドン",
+      "ko": "런던",
+      "ar": "لندن"
+    }
+  },
+  {
+    "code": "NYC",
+    "name": "New York",
+    "country": "US",
+    "country_name": "United States",
+    "airports": [
+      "JFK",
+      "LGA",
+      "EWR"
+    ],
+    "popularity": 3,
+    "aliases": [
+      "NY",
+      "New York City"
+    ],
+    "names": {
+      "zh": "纽约",
+      "ja": "ニューヨーク",
+      "ko": "뉴욕",
+      "ar": "نيويورك"
+    }
+  },
+  {
+    "code": "TYO",
+    "name": "Tokyo",
+    "country": "JP",
+    "country_name": "Japan",
+    "airports": [
+      "HND",
+      "NRT"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "ja": "東京",
+      "zh": "东京",
+      "ko": "도쿄"
+    }
+  },
+  {
+    "code": "BJS",
+    "name": "Beijing",
+    "country": "CN",
+    "country_name": "China",
+    "airports": [
+      "PEK",
+      "PKX"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "zh": "北京",
+      "ja": "北京",
+      "ko": "베이징"
+    }
+  },
+  {
+    "code": "SHA",
+    "name": "Shanghai",
+    "country": "CN",
+    "country_name": "China",
+    "airports": [
+      "PVG",
+      "SHA"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "zh": "上海",
+      "ja": "上海",
+      "ko": "상하이"
+    }
+  },
+  {
+    "code": "SEL",
+    "name": "Seoul",
+    "country": "KR",
+    "country_name": "South Korea",
+    "airports": [
+      "ICN",
+      "GMP"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "ko": "서울",
+      "zh": "首尔",
+      "ja": "ソウル"
+    }
+  },
+  {
+    "code": "PAR",
+    "name": "Paris",
+    "country": "FR",
+    "country_name": "France",
+    "airports": [
+      "CDG",
+      "ORY",
+      "BVA"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "fr": "Paris",
+      "zh": "巴黎",
+      "ja": "パリ"
+    }
+  },
+  {
+    "code": "ROM",
+    "name": "Rome",
+    "country": "IT",
+    "country_name": "Italy",
+    "airports": [
+      "FCO",
+      "CIA"
+    ],
+    "popularity": 3,
+    "aliases": [
+      "Roma"
+    ],
+    "names": {
+      "it": "Roma",
+      "zh": "罗马",
+      "ja": "ローマ"
+    }
+  },
+  {
+    "code": "MIL",
+    "name": "Milan",
+    "country": "IT",
+    "country_name": "Italy",
+    "airports": [
+      "MXP",
+      "LIN",
+      "BGY"
+    ],
+    "popularity": 2,
+    "aliases": [
+      "Milano"
+    ],
+    "names": {
+      "it": "Milano"
+    }
+  },
+  {
+    "code": "WAS",
+    "name": "Washington",
+    "country": "US",
+    "country_name": "United States",
+    "airports": [
+      "IAD",
+      "DCA",
+      "BWI"
+    ],
+    "popularity": 2,
+    "aliases": [
+      "Washington DC",
+      "DC"
+    ],
+    "names": {}
+  },
+  {
+    "code": "SAO",
+    "name": "São Paulo",
+    "country": "BR",
+    "country_name": "Brazil",
+    "airports": [
+      "GRU",
+      "CGH",
+      "VCP"
+    ],
+    "popularity": 3,
+    "aliases": [
+      "Sao Paulo"
+    ],
+    "names": {
+      "pt": "São Paulo"
+    }
+  },
+  {
+    "code": "BUE",
+    "name": "Buenos Aires",
+    "country": "AR",
+    "country_name": "Argentina",
+    "airports": [
+      "EZE",
+      "AEP"
+    ],
+    "popularity": 2,
+    "aliases": [],
+    "names": {
+      "es": "Buenos Aires"
+    }
+  },
+  {
+    "code": "MOW",
+    "name": "Moscow",
+    "country": "RU",
+    "country_name": "Russia",
+    "airports": [
+      "SVO",
+      "DME"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "ru": "Москва"
+    }
+  },
+  {
+    "code": "CHI",
+    "name": "Chicago",
+    "country": "US",
+    "country_name": "United States",
+    "airports": [
+      "ORD",
+      "MDW"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {}
+  },
+  {
+    "code": "BKK",
+    "name": "Bangkok",
+    "country": "TH",
+    "country_name": "Thailand",
+    "airports": [
+      "BKK",
+      "DMK"
+    ],
+    "popularity": 3,
+    "aliases": [],
+    "names": {
+      "th": "กรุงเทพมหานคร",
+      "zh": "曼谷"
+    }
+  },
+  {
+    "code": "OSA",
+    "name": "Osaka",
+    "country": "JP",
+    "country_name": "Japan",
+    "airports": [
+      "KIX",
+      "ITM"
+    ],
+    "popularity": 2,
+    "aliases": [],
+    "names": {
+      "ja": "大阪",
+      "zh": "大阪"
+    }
+  }
+]

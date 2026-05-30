@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Fly Fairly · Airport Search</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root {
+    --bg: #0b1020;
+    --panel: #131a30;
+    --panel-2: #1a2342;
+    --border: #2b3559;
+    --text: #e8ecf7;
+    --muted: #8b95b7;
+    --accent: #4f8cff;
+    --accent-2: #6affb1;
+    --badge: #2b3559;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: 0.3px; }
+  .sub { color: var(--muted); font-size: 13px; margin-bottom: 28px; }
+  .search-box {
+    position: relative;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: border-color 0.15s ease;
+  }
+  .search-box:focus-within { border-color: var(--accent); }
+  .search-box input {
+    flex: 1;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    color: var(--text);
+    font-size: 17px;
+    font-family: inherit;
+  }
+  .search-box input::placeholder { color: var(--muted); }
+  .icon { color: var(--muted); font-size: 16px; }
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 4px 6px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .results { margin-top: 6px; }
+  .result {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    cursor: default;
+    transition: background 0.1s ease;
+  }
+  .result:hover { background: var(--panel-2); }
+  .result .row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .badge {
+    background: var(--badge);
+    color: var(--text);
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.5px;
+    min-width: 44px;
+    text-align: center;
+  }
+  .badge.metro { background: #2c4a8f; }
+  .badge.region { background: #3d6e4a; }
+  .title { font-size: 15px; font-weight: 500; flex: 1; }
+  .subtitle { color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .matched { color: var(--muted); font-size: 10.5px; font-family: ui-monospace, monospace; margin-left: 8px; opacity: 0.7; }
+  .children {
+    margin-top: 8px;
+    padding-left: 12px;
+    border-left: 2px solid var(--border);
+  }
+  .children .result {
+    background: transparent;
+    border: 0;
+    padding: 6px 10px;
+    margin: 0;
+  }
+  .children .result:hover { background: var(--panel-2); }
+  .empty { color: var(--muted); text-align: center; padding: 24px; font-size: 14px; }
+  .examples { margin-top: 20px; }
+  .examples h3 { font-size: 12px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.8px; margin: 0 0 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 12px;
+    color: var(--text);
+    cursor: pointer;
+    transition: background 0.1s ease;
+  }
+  .chip:hover { background: var(--panel-2); border-color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Fly Fairly · Airport Search</h1>
+  <div class="sub">Type an IATA code, city, country, state, alias, typo, or a name in any script.</div>
+
+  <div class="search-box">
+    <span class="icon">⌕</span>
+    <input id="q" type="text" placeholder="JFK · Heathrow · Bali · Hawaii · 東京 · São Paulo · Londn" autofocus autocomplete="off" />
+  </div>
+
+  <div class="meta">
+    <span id="meta-left">—</span>
+    <span id="meta-right"></span>
+  </div>
+
+  <div class="results" id="results"></div>
+
+  <div class="examples">
+    <h3>Try the failure cases</h3>
+    <div class="chips" id="examples"></div>
+  </div>
+</div>
+
+<script>
+const EXAMPLES = [
+  "JFK", "Heathrow", "LON", "London", "Londn", "Hawaii", "Ontario",
+  "Bali", "Florida", "Manama", "TUL", "Brussels", "東京", "北京", "서울",
+  "دبي", "Sao Paulo", "São Paulo", "Roma", "München", "Goa"
+];
+
+const $q = document.getElementById("q");
+const $results = document.getElementById("results");
+const $metaLeft = document.getElementById("meta-left");
+const $metaRight = document.getElementById("meta-right");
+const $examples = document.getElementById("examples");
+
+EXAMPLES.forEach(e => {
+  const c = document.createElement("button");
+  c.className = "chip";
+  c.textContent = e;
+  c.onclick = () => { $q.value = e; doSearch(); };
+  $examples.appendChild(c);
+});
+
+let pending = null;
+$q.addEventListener("input", () => {
+  clearTimeout(pending);
+  pending = setTimeout(doSearch, 80);
+});
+
+async function doSearch() {
+  const q = $q.value.trim();
+  if (!q) { $results.innerHTML = ""; $metaLeft.textContent = "—"; $metaRight.textContent = ""; return; }
+  const resp = await fetch(`/search?q=${encodeURIComponent(q)}&limit=10`);
+  const data = await resp.json();
+  render(data);
+}
+
+function render(data) {
+  $metaLeft.textContent = `${data.count} result${data.count === 1 ? "" : "s"}`;
+  $metaRight.textContent = `${data.took_ms.toFixed(1)} ms`;
+  if (!data.results.length) {
+    $results.innerHTML = '<div class="empty">No matches.</div>';
+    return;
+  }
+  $results.innerHTML = data.results.map(renderResult).join("");
+}
+
+function renderResult(r) {
+  const badge = r.kind === "metro"
+    ? `<span class="badge metro">${escape(r.metro_code)}</span>`
+    : r.kind === "region"
+      ? `<span class="badge region">REG</span>`
+      : `<span class="badge">${escape(r.iata || "")}</span>`;
+
+  const children = (r.children && r.children.length)
+    ? `<div class="children">${r.children.map(c => `
+        <div class="result"><div class="row">
+          <span class="badge">${escape(c.iata || "")}</span>
+          <div style="flex:1">
+            <div class="title">${escape(c.name)}</div>
+            <div class="subtitle">${escape(c.subtitle)}</div>
+          </div>
+        </div></div>`).join("")}</div>`
+    : "";
+
+  return `<div class="result"><div class="row">
+    ${badge}
+    <div style="flex:1">
+      <div class="title">${escape(r.name)}<span class="matched">${escape(r.matched_on)} · ${r.score.toFixed(0)}</span></div>
+      <div class="subtitle">${escape(r.subtitle)}</div>
+    </div>
+  </div>${children}</div>`;
+}
+
+function escape(s) {
+  if (s == null) return "";
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+</script>
+</body>
+</html>

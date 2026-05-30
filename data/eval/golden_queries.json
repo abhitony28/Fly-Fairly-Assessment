@@ -1,0 +1,83 @@
+[
+  {"query": "JFK", "expect": {"top_iata": "JFK"}, "tag": "iata_exact"},
+  {"query": "jfk", "expect": {"top_iata": "JFK"}, "tag": "iata_case_insensitive"},
+  {"query": "LHR", "expect": {"top_iata": "LHR"}, "tag": "iata_exact"},
+  {"query": "BAH", "expect": {"top_iata": "BAH"}, "tag": "iata_exact"},
+  {"query": "TUL", "expect": {"top_iata": "TUL"}, "tag": "iata_exact_was_missing"},
+  {"query": "CTA", "expect": {"top_iata": "CTA"}, "tag": "iata_exact_was_missing"},
+  {"query": "BLR", "expect": {"top_iata": "BLR"}, "tag": "iata_exact"},
+
+  {"query": "Heathrow", "expect": {"top_iata": "LHR"}, "tag": "alias"},
+  {"query": "Newark", "expect": {"top_iata": "EWR"}, "tag": "alias"},
+  {"query": "Kennedy", "expect": {"top_iata": "JFK"}, "tag": "alias"},
+
+  {"query": "Tulsa", "expect": {"top_iata": "TUL"}, "tag": "city"},
+  {"query": "Manama", "expect": {"top_iata": "BAH"}, "tag": "city_was_missing"},
+  {"query": "Bengaluru", "expect": {"top_iata": "BLR"}, "tag": "city"},
+  {"query": "Bangalore", "expect": {"top_iata": "BLR"}, "tag": "alias_old_name"},
+  {"query": "Brussels", "expect": {"top_iata": "BRU"}, "tag": "friendly_city_name"},
+  {"query": "Zaventem", "expect": {"top_iata": "BRU"}, "tag": "alias_municipality"},
+  {"query": "Mumbai", "expect": {"top_iata": "BOM"}, "tag": "city"},
+  {"query": "Bombay", "expect": {"top_iata": "BOM"}, "tag": "alias_old_name"},
+
+  {"query": "Bali", "expect": {"top_iata": "DPS", "must_not_include_top1": "BPN"}, "tag": "tourism_alias"},
+  {"query": "Goa", "expect": {"top_iata": "GOI"}, "tag": "tourism_alias_beats_genoa_iata"},
+  {"query": "GOA", "expect": {"top_iata": "GOA"}, "tag": "uppercase_iata_beats_alias"},
+
+  {"query": "Sao Paulo", "expect": {"any_iata": ["GRU", "CGH", "VCP"], "any_metro": "SAO"}, "tag": "accent_drop"},
+  {"query": "São Paulo", "expect": {"any_iata": ["GRU", "CGH", "VCP"], "any_metro": "SAO"}, "tag": "accent_native"},
+  {"query": "Roma", "expect": {"any_iata": ["FCO", "CIA"], "any_metro": "ROM"}, "tag": "exonym"},
+  {"query": "München", "expect": {"top_iata": "MUC"}, "tag": "exonym_accent"},
+  {"query": "Munich", "expect": {"top_iata": "MUC"}, "tag": "exonym"},
+
+  {"query": "Londn", "expect": {"top_iata_in": ["LHR", "LGW", "LCY", "LTN", "STN"], "top_metro_or_iata": "LON"}, "tag": "typo_one_edit"},
+  {"query": "Pariss", "expect": {"top_metro_or_iata": "PAR"}, "tag": "typo_trailing"},
+
+  {"query": "LON", "expect": {"top_metro": "LON"}, "tag": "metro_code"},
+  {"query": "NYC", "expect": {"top_metro": "NYC"}, "tag": "metro_code"},
+  {"query": "TYO", "expect": {"top_metro": "TYO"}, "tag": "metro_code"},
+  {"query": "PAR", "expect": {"top_metro": "PAR"}, "tag": "metro_code"},
+
+  {"query": "London", "expect": {"top_iata_in": ["LHR", "LGW", "LCY", "LTN", "STN"], "must_include_iata": ["YXU", "LOZ"]}, "tag": "disambiguation"},
+  {"query": "Ontario", "expect": {"any_iata": ["YYZ", "YXU", "YOW"]}, "tag": "region_rollup"},
+
+  {"query": "Hawaii", "expect": {"region_includes_all_of": ["HNL", "OGG", "KOA", "LIH"]}, "tag": "region_rollup_us_state"},
+  {"query": "Florida", "expect": {"region_includes_all_of": ["MIA", "MCO", "TPA", "FLL"], "must_not_include_iata": ["SCL"]}, "tag": "region_rollup_blocks_chile"},
+
+  {"query": "東京", "expect": {"top_metro": "TYO"}, "tag": "japanese"},
+  {"query": "北京", "expect": {"top_metro": "BJS"}, "tag": "chinese"},
+  {"query": "서울", "expect": {"top_metro": "SEL"}, "tag": "korean"},
+  {"query": "دبي", "expect": {"top_iata": "DXB"}, "tag": "arabic"},
+  {"query": "Москва", "expect": {"top_metro": "MOW"}, "tag": "cyrillic"},
+  {"query": "希思罗机场", "expect": {"top_iata": "LHR"}, "tag": "chinese_airport_name"},
+
+  {"query": "Heathro", "expect": {"top_iata": "LHR"}, "tag": "typo_alias"},
+  {"query": "Cantania", "expect": {"top_iata": "CTA"}, "tag": "typo_city"},
+  {"query": "Singapore", "expect": {"top_iata": "SIN"}, "tag": "city"},
+
+  {"query": "  jfk  ", "expect": {"top_iata": "JFK"}, "tag": "whitespace_handling"},
+  {"query": "Honolulu", "expect": {"top_iata": "HNL"}, "tag": "city"},
+  {"query": "ATL", "expect": {"top_iata": "ATL"}, "tag": "iata"},
+  {"query": "Dubai", "expect": {"top_iata": "DXB"}, "tag": "city"},
+
+  {"query": "Sambhajinagar", "expect": {"top_iata": "IXU"}, "tag": "llm_v1_city_rename"},
+  {"query": "Chhatrapati Sambhajinagar", "expect": {"top_iata": "IXU"}, "tag": "llm_v1_city_rename"},
+  {"query": "Aurangabad", "expect": {"top_iata": "IXU"}, "tag": "llm_v1_old_name_still_works"},
+  {"query": "Trivandrum", "expect": {"top_iata": "TRV"}, "tag": "llm_v1_old_name"},
+  {"query": "Rangoon", "expect": {"top_iata": "RGN"}, "tag": "llm_v1_old_name"},
+  {"query": "Aruba", "expect": {"top_iata": "AUA"}, "tag": "llm_v1_tourism"},
+  {"query": "Tahiti", "expect": {"top_iata": "PPT"}, "tag": "llm_v1_tourism"},
+  {"query": "Maldives", "expect": {"top_iata": "MLE"}, "tag": "llm_v1_tourism_country"},
+  {"query": "Mallorca", "expect": {"top_iata": "PMI"}, "tag": "llm_v1_island"},
+  {"query": "Majorca", "expect": {"top_iata": "PMI"}, "tag": "llm_v1_island_anglicized"},
+  {"query": "Cologne", "expect": {"top_iata": "CGN"}, "tag": "llm_v1_exonym"},
+  {"query": "Crete", "expect": {"top_iata": "HER"}, "tag": "llm_v1_island"},
+  {"query": "Koh Samui", "expect": {"top_iata": "USM"}, "tag": "llm_v1_tourism"},
+
+  {"query": "Kasho", "expect": {"top_iata": "VNS"}, "tag": "typo_5char_one_sub"},
+  {"query": "Tokio", "expect": {"top_metro_or_iata": "TYO"}, "tag": "typo_5char_one_sub"},
+
+  {"query": "Ahm", "expect": {"any_iata": ["AMD"]}, "tag": "prefix_3char"},
+  {"query": "Bali", "expect": {"top_iata": "DPS", "any_iata": ["DPS", "BPN"]}, "tag": "prefix_secondary_alongside_exact"},
+  {"query": "Bang", "expect": {"any_iata": ["BLR", "BKK"]}, "tag": "prefix_ambiguous"}
+]
